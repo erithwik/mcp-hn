@@ -1,4 +1,5 @@
 # Hacker News MCP Server
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/erithwik/mcp-hn)](https://archestra.ai/mcp-catalog/erithwik__mcp-hn)
 
 [![smithery badge](https://smithery.ai/badge/mcp-hn)](https://smithery.ai/server/mcp-hn)
 
